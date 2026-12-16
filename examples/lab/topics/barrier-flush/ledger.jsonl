@@ -1,0 +1,14 @@
+{"at":"2026-06-12T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「闸后换水」记作合作课题，先看闸门调度与旧水残留的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["tide"],"state":"author-said","by":"author","quote":"这项工作归到河口潮汐。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:17:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「闸后换水」先把问题放在想法里。","note":"河口在落潮前开闸一次，究竟排走多少原来留在内湾的水，又有多少会在下次涨潮返回？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"俞芦津这条关系我按「深度合作」记录。","note":"共同设计河口沿程走航和定点潮位观测。","target":"person-yu","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"唐泠涧这条关系我按「一般」记录。","note":"复核湍流耗散率的噪声下限。","target":"person-tang","source":"notes/record.md#L20"}
+{"at":"2026-07-17T09:30:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「闸后换水」已有一轮初步比较，转入探索。","note":"确认本轮工作的范围。","source":"notes/record.md#L24"}
+{"at":"2026-08-04T09:43:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议将「闸后换水」转入主线，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L28"}
+{"at":"2026-08-06T09:56:00+08:00","field":"stage","value":"主线","state":"author-confirmed","by":"author","quote":"「闸后换水」我确认把这项比较列为主线。","note":"确认本轮工作的范围。","source":"notes/record.md#L32"}
+{"at":"2026-08-10T11:01:00+08:00","field":"paradigm","value":"目标驱动","state":"author-said","by":"author","quote":"我对「闸后换水」的取向是目标驱动。","note":"河口在落潮前开闸一次，究竟排走多少原来留在内湾的水，又有多少会在下次涨潮返回？","source":"notes/record.md#L36"}
+{"at":"2026-08-24T10:09:00+08:00","field":"stage","value":"成稿","state":"agent-inferred","by":"agent:scout","quote":"建议将「闸后换水」转入成稿，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L40"}
+{"at":"2026-08-26T10:22:00+08:00","field":"stage","value":"成稿","state":"author-confirmed","by":"author","quote":"「闸后换水」我确认进入成稿，保留误差来源。","note":"确认本轮工作的范围。","source":"notes/record.md#L44"}
+{"at":"2026-09-13T10:35:00+08:00","field":"stage","value":"投稿或完成","state":"agent-inferred","by":"agent:scout","quote":"建议将「闸后换水」转入投稿或完成，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L48"}
+{"at":"2026-09-15T10:48:00+08:00","field":"stage","value":"投稿或完成","state":"author-confirmed","by":"author","quote":"「闸后换水」我确认本轮已经完成，后面的检验另起记录。","note":"落潮初期开闸时出口通量最大，但紧邻岸线的回流把一部分旧水留在湾口。仅用闸门累计流量会高估换水比例。","source":"notes/record.md#L52"}
+{"at":"2026-09-15T11:14:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L56"}

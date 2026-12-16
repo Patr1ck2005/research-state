@@ -1,0 +1,7 @@
+{"at":"2026-06-11T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「冰楔开裂」记作合作课题，先看冰楔裂隙与地温骤降的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["frost"],"state":"author-said","by":"author","quote":"这项工作归到冻土演变。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"聂雪阶这条关系我按「深度合作」记录。","note":"设计盐水入渗和冻胀的低温对照。","target":"person-nie","source":"notes/record.md#L12"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"agent-inferred","by":"agent:scout","quote":"岑凛舟的合作深度暂列为一般，还需要作者核对。","note":"共同维护浮冰漂移阵列，负责波浪谱质控。","target":"person-ling","source":"notes/record.md#L16"}
+{"at":"2026-11-24T09:17:00+08:00","field":"stage","value":"探索","state":"agent-inferred","by":"agent:scout","quote":"建议把「冰楔开裂」放在探索，待作者确认。","note":"积雪较薄的冰楔常常先开裂，厚雪段的地温下降平缓。风吹雪同时改变地表荷载，难以直接用气温代替地温。","source":"notes/record.md#L20"}
+{"at":"2026-11-24T09:30:00+08:00","field":"paradigm","value":"探索驱动","state":"agent-inferred","by":"agent:scout","quote":"根据现有设计，我建议按探索驱动组织「冰楔开裂」，待作者确认。","note":"匹配最低地温后比较开裂和未开裂的寒潮，再用另一条冰楔检验阈值。若预测只依赖雪厚，就重新检查应变传递深度。","source":"notes/record.md#L24"}
+{"at":"2026-11-24T09:43:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L28"}

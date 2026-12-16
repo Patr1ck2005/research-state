@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>科研全景 · 在线演示 | Research Atlas demo</title>
+<meta name="description" content="研究状态框架的参考实现：一张可拖动、缩放的科研全景图。全部课题、人物与单位均为虚构。">
+<!-- Repository URL, e.g. https://github.com/owner/repo. Sources then open on GitHub at the cited line. -->
+<meta name="demo-repo" content="">
+<link rel="stylesheet" href="assets/cockpit.css">
+<link rel="stylesheet" href="assets/panorama/panorama.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class="app demo-app">
+<div class="workspace panorama-page plate-open">
+<main id="main" tabindex="-1"><div id="view"><p class="notice demo-loading" id="loading">正在读取示例课题库……</p></div></main>
+</div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<noscript>演示需要启用 JavaScript。</noscript>
+<script src="assets/vendor/d3-dispatch.min.js"></script>
+<script src="assets/vendor/d3-quadtree.min.js"></script>
+<script src="assets/vendor/d3-timer.min.js"></script>
+<script src="assets/vendor/d3-force.min.js"></script>
+<script src="assets/vendor/pixi.min.js"></script>
+<script src="assets/vendor/pixi-csp.min.js"></script>
+<script src="assets/panorama/offline-image.js"></script>
+<script src="assets/panorama/model.js"></script>
+<script src="assets/panorama/media.js"></script>
+<script src="assets/panorama/scene.js"></script>
+<script src="assets/panorama/graph.js"></script>
+<script src="assets/panorama/editorial.js"></script>
+<script src="assets/panorama/review.js"></script>
+<script src="assets/panorama/panorama.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

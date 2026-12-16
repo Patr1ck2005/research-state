@@ -1,0 +1,11 @@
+{"at":"2026-06-13T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「冻崖退缩」记作合作课题，先看冻崖掏蚀与悬挑坍塌的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["frost","sand"],"state":"author-said","by":"author","quote":"这项工作归到冻土演变、泥沙输运。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:30:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「冻崖退缩」先把问题放在想法里。","note":"海浪掏空冻土崖脚后，崖顶往往还能维持数天，哪一个几何量最能预告下一次整块坍塌？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"温砾秋这条关系我按「深度合作」记录。","note":"沿冻崖剖面测量悬挑长度和裂隙。","target":"person-wen","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"时岸白这条关系我按「一般」记录。","note":"比对岩芯粒径剖面与海床地形。","target":"person-shi","source":"notes/record.md#L20"}
+{"at":"2026-07-03T09:17:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"绒苔取芯队这条关系我按「一般」记录。","note":"共用低温取芯流程，保留泥层与冰层界面。","target":"team-cores","source":"notes/record.md#L24"}
+{"at":"2026-08-10T10:22:00+08:00","field":"paradigm","value":"假设驱动","state":"author-said","by":"author","quote":"我对「冻崖退缩」的取向是假设驱动。","note":"海浪掏空冻土崖脚后，崖顶往往还能维持数天，哪一个几何量最能预告下一次整块坍塌？","source":"notes/record.md#L28"}
+{"at":"2026-09-21T09:43:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「冻崖退缩」已有一轮初步比较，转入探索。","note":"确认本轮工作的范围。","source":"notes/record.md#L32"}
+{"at":"2026-12-13T09:56:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议将「冻崖退缩」转入主线，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L36"}
+{"at":"2026-12-15T10:09:00+08:00","field":"stage","value":"主线","state":"author-confirmed","by":"author","quote":"「冻崖退缩」我确认把这项比较列为主线。","note":"薄冰层段的裂缝张开较快，但最长的悬挑并未最先断裂。一次暴雨给裂缝注水，可能短时增加了弯曲负荷。","source":"notes/record.md#L40"}
+{"at":"2026-12-15T10:35:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L44"}

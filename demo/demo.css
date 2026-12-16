@@ -1,0 +1,11 @@
+/* The demo shows the panorama alone: no navigation sidebar, no work drawer. */
+.demo-app{display:block;min-height:100dvh}
+.demo-app .workspace{min-height:100dvh}
+.demo-loading{margin:18px 3.4%}
+.atlas .atlas-work{display:none}
+.atlas .searchbox{display:inline-flex;align-items:center}
+.atlas .searchbox input{min-width:12em}
+.demo-notice strong{color:var(--ink);font-weight:600}
+.demo-notice a{color:var(--brand)}
+/* The controller lens shows live agent sessions of the author's own machine; the demo has none. */
+.atlas .atlas-lens[data-lens=controllers]{display:none}

@@ -1,0 +1,7 @@
+{"at":"2026-06-13T08:25:00+08:00","field":"type","value":"零散想法","state":"author-said","by":"author","quote":"我把「沙丘截沙」记作零散想法，先看风成沉积与草带截沙的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["sand"],"state":"author-said","by":"author","quote":"这项工作归到泥沙输运。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"指导","state":"author-said","by":"author","quote":"牟沙砾这条关系我按「指导」记录。","note":"研究生，估计泥床起动条件和滩砂跃移距离。","target":"person-mou","source":"notes/record.md#L12"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"安苔声这条关系我按「一般」记录。","note":"维护湖塘地温链并复查冻结界面。","target":"person-an","source":"notes/record.md#L16"}
+{"at":"2026-11-11T09:17:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「沙丘截沙」先把问题放在想法里。","note":"海滩干砂越过第一排草丛后，沉积最厚的位置会随风速向内陆移动，还是由草带孔隙率固定？","source":"notes/record.md#L20"}
+{"at":"2026-11-14T09:30:00+08:00","field":"paradigm","value":"目标驱动","state":"agent-inferred","by":"agent:scout","quote":"根据现有设计，我建议按目标驱动组织「沙丘截沙」，待作者确认。","note":"使用预先平衡含水量的床沙，按草高归一捕获距离。若不同孔隙率的沉积峰重合，就优先检验草高控制的遮蔽尺度。","source":"notes/record.md#L24"}
+{"at":"2026-11-14T09:43:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L28"}

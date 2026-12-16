@@ -1,0 +1,7 @@
+{"at":"2026-06-15T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「融池排水」记作合作课题，先看融池排水与短波收支的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["ice"],"state":"author-said","by":"author","quote":"这项工作归到海冰过程。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"舒霰禾这条关系我按「深度合作」记录。","note":"负责雪面测高和声呐断面的空间配准。","target":"person-shu","source":"notes/record.md#L12"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"岑凛舟这条关系我按「一般」记录。","note":"共同维护浮冰漂移阵列，负责波浪谱质控。","target":"person-ling","source":"notes/record.md#L16"}
+{"at":"2026-11-26T09:17:00+08:00","field":"stage","value":"探索","state":"agent-inferred","by":"agent:scout","quote":"建议把「融池排水」放在探索，待作者确认。","note":"浅融池面积先减少，日平均反照率到次日才明显上升。排水后的一场薄雪同时覆盖了白冰和池底，两个过程尚难拆开。","source":"notes/record.md#L20"}
+{"at":"2026-11-26T09:30:00+08:00","field":"paradigm","value":"探索驱动","state":"agent-inferred","by":"agent:scout","quote":"根据现有设计，我建议按探索驱动组织「融池排水」，待作者确认。","note":"在无降雪时段配对同深度的排水池和封闭池。若扣除白冰面积后依然保留相同的回升量，补测池底气泡体积分数。","source":"notes/record.md#L24"}
+{"at":"2026-11-26T09:43:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L28"}

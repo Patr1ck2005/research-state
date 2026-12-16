@@ -1,0 +1,11 @@
+{"at":"2026-06-11T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「泥炭埋藏」记作合作课题，先看泥炭分解与碳埋藏的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["carbon"],"state":"author-said","by":"author","quote":"这项工作归到滨海碳循环。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:17:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「泥炭埋藏」先把问题放在想法里。","note":"相同来源的有机碳埋入盐沼之后，多深才能避开根系供氧引起的快速分解？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"白沼言这条关系我按「深度合作」记录。","note":"开展泥炭分解培养和有氧时间对照。","target":"person-bai","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"聂雪阶这条关系我按「一般」记录。","note":"设计盐水入渗和冻胀的低温对照。","target":"person-nie","source":"notes/record.md#L20"}
+{"at":"2026-08-10T10:09:00+08:00","field":"paradigm","value":"假设驱动","state":"author-said","by":"author","quote":"我对「泥炭埋藏」的取向是假设驱动。","note":"相同来源的有机碳埋入盐沼之后，多深才能避开根系供氧引起的快速分解？","source":"notes/record.md#L24"}
+{"at":"2026-09-21T09:30:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「泥炭埋藏」已有一轮初步比较，转入探索。","note":"确认本轮工作的范围。","source":"notes/record.md#L28"}
+{"at":"2026-12-14T09:43:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议将「泥炭埋藏」转入主线，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L32"}
+{"at":"2026-12-16T09:56:00+08:00","field":"stage","value":"主线","state":"author-confirmed","by":"author","quote":"「泥炭埋藏」我确认把这项比较列为主线。","note":"浅层泥炭碳损失较快，但一处根系密集的深层也出现相同现象。袋中细颗粒被水带走会被误记为分解损失。","source":"notes/record.md#L36"}
+{"at":"2026-12-16T10:22:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L40"}
+{"at":"2026-12-16T10:35:00+08:00","field":"category","value":["carbon"],"state":"measured","by":"file","quote":"目录记录的分类为carbon。","note":"源文件分类行的抄录。","source":"notes/record.md#L44"}

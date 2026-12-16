@@ -1,0 +1,9 @@
+{"at":"2026-06-12T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「藻屑外输」记作合作课题，先看海藻碎屑与有机碳外输的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["carbon"],"state":"author-said","by":"author","quote":"这项工作归到滨海碳循环。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:30:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「藻屑外输」先把问题放在想法里。","note":"海藻碎屑离开岩礁后，是大块藻片还是细小颗粒承担了主要的有机碳外输？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"邢藻音这条关系我按「深度合作」记录。","note":"分离藻屑粒级并测量干重碳含量。","target":"person-cen","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"乔雾岚这条关系我按「一般」记录。","note":"用冷台成像核对冰内卤水的连通路径。","target":"person-qiao","source":"notes/record.md#L20"}
+{"at":"2026-07-03T09:17:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"绒苔取芯队这条关系我按「一般」记录。","note":"共用低温取芯流程，保留泥层与冰层界面。","target":"team-cores","source":"notes/record.md#L24"}
+{"at":"2026-08-10T09:56:00+08:00","field":"paradigm","value":"假设驱动","state":"author-said","by":"author","quote":"我对「藻屑外输」的取向是假设驱动。","note":"海藻碎屑离开岩礁后，是大块藻片还是细小颗粒承担了主要的有机碳外输？","source":"notes/record.md#L28"}
+{"at":"2026-12-05T09:43:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「藻屑外输」已有一轮初步比较，转入探索。","note":"大块藻片多在表层被回收，细碎藻屑集中在近底层。常用网目会漏掉最小一档颗粒，外输通量的粒级排序仍不稳。","source":"notes/record.md#L32"}
+{"at":"2026-12-05T10:09:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L36"}

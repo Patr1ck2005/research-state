@@ -1,0 +1,8 @@
+{"at":"2026-06-17T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「絮团破碎」记作合作课题，先看絮团粒径与剪切破碎的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["sand"],"state":"author-said","by":"author","quote":"这项工作归到泥沙输运。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:17:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「絮团破碎」先把问题放在想法里。","note":"含泥沙的淡水突然遇到盐水时，大絮团先增长再破碎的转折点受剪切历史控制吗？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"戴蒲夏这条关系我按「深度合作」记录。","note":"负责悬沙取样和絮团轮廓复核。","target":"person-dai","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"俞芦津这条关系我按「一般」记录。","note":"共同设计河口沿程走航和定点潮位观测。","target":"person-yu","source":"notes/record.md#L20"}
+{"at":"2026-11-30T09:30:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「絮团破碎」已有一轮初步比较，转入探索。","note":"相同剪切率下，降档时的大絮团比例低于升档时。拥挤图像中的相邻颗粒容易被合并，最初的增长速度可能被高估。","source":"notes/record.md#L24"}
+{"at":"2026-11-30T09:43:00+08:00","field":"paradigm","value":"探索驱动","state":"agent-inferred","by":"agent:scout","quote":"根据现有设计，我建议按探索驱动组织「絮团破碎」，待作者确认。","note":"稀释取样并用两种轮廓分割方法重新计算粒径分布。若回线面积对识别方法敏感，就只报告独立量得的泥沙沉降通量。","source":"notes/record.md#L28"}
+{"at":"2026-11-30T09:56:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L32"}

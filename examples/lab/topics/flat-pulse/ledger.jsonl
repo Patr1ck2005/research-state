@@ -1,0 +1,9 @@
+{"at":"2026-06-16T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「滩面潮波」记作合作课题，先看潮沟溢流与漫淹波的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["tide"],"state":"author-said","by":"author","quote":"这项工作归到河口潮汐。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:17:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「滩面潮波」先把问题放在想法里。","note":"河口潮滩刚被淹没时，十分钟以内的水位跃升能否由潮沟向滩面溢流单独造成？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"祝涟青这条关系我按「深度合作」记录。","note":"维护潮沟水准网并校验漫淹传感器。","target":"person-zhu","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"匡渚吟这条关系我按「一般」记录。","note":"主持往复水槽试验与示踪砂回收。","target":"person-kuang","source":"notes/record.md#L20"}
+{"at":"2026-08-10T09:43:00+08:00","field":"paradigm","value":"探索驱动","state":"author-said","by":"author","quote":"我对「滩面潮波」的取向是探索驱动。","note":"河口潮滩刚被淹没时，十分钟以内的水位跃升能否由潮沟向滩面溢流单独造成？","source":"notes/record.md#L24"}
+{"at":"2026-12-15T09:30:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「滩面潮波」已有一轮初步比较，转入探索。","note":"靠近潮沟的三个测点几乎同时起涨，滩脊后方却有第二个小峰。传感器出水后重新受压的响应仍需单独标定。","source":"notes/record.md#L28"}
+{"at":"2026-12-15T09:56:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L32"}
+{"at":"2026-12-15T10:09:00+08:00","field":"category","value":["tide"],"state":"measured","by":"file","quote":"目录记录的分类为tide。","note":"源文件分类行的抄录。","source":"notes/record.md#L36"}

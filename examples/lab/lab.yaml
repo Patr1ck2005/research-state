@@ -1,0 +1,154 @@
+name: 雾屿海岸与极地实验室
+author: 阮汀霁
+fictional: true
+reference_date: '2026-12-16'
+categories:
+- id: ice
+  name: 海冰过程
+  hue: 261.429
+  neutral: false
+  color: '#005a7c'
+  nightColor: '#77b0cd'
+  style:
+    ink: .44 .092 232
+    wash: .84 .056 227
+    at:
+    - 0.26
+    - 0.3
+    mobile:
+    - 0.26
+    - 0.29
+    width: 0.34
+    height: 0.32
+    tilt: -12
+- id: tide
+  name: 河口潮汐
+  hue: 107.143
+  neutral: false
+  color: '#644168'
+  nightColor: '#b999bc'
+  style:
+    ink: .43 .076 323
+    wash: .87 .046 330
+    at:
+    - 0.63
+    - 0.2
+    mobile:
+    - 0.72
+    - 0.17
+    width: 0.28
+    height: 0.26
+    tilt: 14
+- id: sand
+  name: 泥沙输运
+  hue: 4.286
+  neutral: false
+  color: '#914427'
+  nightColor: '#de9981'
+  style:
+    ink: .48 .113 40
+    wash: .85 .060 45
+    at:
+    - 0.49
+    - 0.56
+    mobile:
+    - 0.4
+    - 0.51
+    width: 0.28
+    height: 0.3
+    tilt: 13
+- id: carbon
+  name: 滨海碳循环
+  hue: 158.571
+  neutral: false
+  color: '#16543f'
+  nightColor: '#7fad99'
+  style:
+    ink: .40 .072 166
+    wash: .84 .056 160
+    at:
+    - 0.81
+    - 0.62
+    mobile:
+    - 0.76
+    - 0.67
+    width: 0.27
+    height: 0.28
+    tilt: -16
+- id: frost
+  name: 冻土演变
+  hue: 210
+  neutral: false
+  color: '#7b510d'
+  nightColor: '#c9a475'
+  style:
+    ink: .47 .095 72
+    wash: .86 .060 80
+    at:
+    - 0.33
+    - 0.84
+    mobile:
+    - 0.32
+    - 0.87
+    width: 0.28
+    height: 0.23
+    tilt: -11
+- id: mix
+  name: 海洋混合
+  hue: 312.857
+  neutral: false
+  color: '#455280'
+  nightColor: '#9aa7d0'
+  style:
+    ink: .45 .077 271
+    wash: .87 .045 267
+    at:
+    - 0.69
+    - 0.86
+    mobile:
+    - 0.76
+    - 0.92
+    width: 0.23
+    height: 0.19
+    tilt: 13
+stages:
+- 想法
+- 探索
+- 主线
+- 成稿
+- 投稿或完成
+- 待核
+types:
+- 合作课题
+- 学生指导
+- 零散想法
+- 待核
+paradigms:
+- 探索驱动
+- 假设驱动
+- 目标驱动
+role_deck:
+- name: 提出问题
+  symbol: '?'
+  color: '#a4a6c5'
+- name: 物理主线
+  symbol: ∿
+  color: '#86a8b2'
+- name: 理论推导
+  symbol: ∑
+  color: '#aa99b5'
+- name: 计算验证
+  symbol: ▦
+  color: '#88a79b'
+- name: 组图审美
+  symbol: ◈
+  color: '#bc9ba5'
+- name: 成稿把关
+  symbol: ✎
+  color: '#bba58d'
+- name: 指标监督
+  symbol: ◎
+  color: '#abb492'
+- name: 对外合作 / 汇报
+  symbol: ↗
+  color: '#8fa2bc'

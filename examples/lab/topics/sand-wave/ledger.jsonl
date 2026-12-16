@@ -1,0 +1,13 @@
+{"at":"2026-06-11T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「沙波迁移」记作合作课题，先看沙波迁移与床沙起动的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["sand"],"state":"author-said","by":"author","quote":"这项工作归到泥沙输运。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:30:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「沙波迁移」先把问题放在想法里。","note":"海床沙波在往复流中向较弱的一侧移动，泥沙输运的方向能否由两次流速峰的持续时间预测？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"匡渚吟这条关系我按「深度合作」记录。","note":"主持往复水槽试验与示踪砂回收。","target":"person-kuang","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"柴湾宁这条关系我按「一般」记录。","note":"复核分汊河道的浅水模型及开闸边界。","target":"person-chai","source":"notes/record.md#L20"}
+{"at":"2026-07-03T09:17:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"绒苔取芯队这条关系我按「一般」记录。","note":"共用低温取芯流程，保留泥层与冰层界面。","target":"team-cores","source":"notes/record.md#L24"}
+{"at":"2026-08-10T10:48:00+08:00","field":"paradigm","value":"假设驱动","state":"author-said","by":"author","quote":"我对「沙波迁移」的取向是假设驱动。","note":"海床沙波在往复流中向较弱的一侧移动，泥沙输运的方向能否由两次流速峰的持续时间预测？","source":"notes/record.md#L28"}
+{"at":"2026-08-23T09:43:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「沙波迁移」已有一轮初步比较，转入探索。","note":"确认本轮工作的范围。","source":"notes/record.md#L32"}
+{"at":"2026-10-17T09:56:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议将「沙波迁移」转入主线，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L36"}
+{"at":"2026-10-19T10:09:00+08:00","field":"stage","value":"主线","state":"author-confirmed","by":"author","quote":"「沙波迁移」我确认把这项比较列为主线。","note":"确认本轮工作的范围。","source":"notes/record.md#L40"}
+{"at":"2026-12-13T10:22:00+08:00","field":"stage","value":"成稿","state":"agent-inferred","by":"agent:scout","quote":"建议将「沙波迁移」转入成稿，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L44"}
+{"at":"2026-12-15T10:35:00+08:00","field":"stage","value":"成稿","state":"author-confirmed","by":"author","quote":"「沙波迁移」我确认进入成稿，保留误差来源。","note":"粗砂组只有短时流速峰能带动床沙，细砂组在较长的弱流中也会移动。直接取整段平均流速会把两组都判为静止。","source":"notes/record.md#L48"}
+{"at":"2026-12-15T11:01:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L52"}

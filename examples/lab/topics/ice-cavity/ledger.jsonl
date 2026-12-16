@@ -1,0 +1,11 @@
+{"at":"2026-06-10T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「冰下热侵入」记作合作课题，先看冰架水腔与暖水混合的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["mix","ice"],"state":"author-said","by":"author","quote":"这项工作归到海洋混合、海冰过程。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:30:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「冰下热侵入」先把问题放在想法里。","note":"外侧暖水间歇越过浅坎进入冰架下方时，有多少热量在接触冰底之前就被湍流混合稀释？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"唐泠涧这条关系我按「深度合作」记录。","note":"复核湍流耗散率的噪声下限。","target":"person-tang","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"舒霰禾这条关系我按「一般」记录。","note":"负责雪面测高和声呐断面的空间配准。","target":"person-shu","source":"notes/record.md#L20"}
+{"at":"2026-07-03T09:17:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"洄鲸断面队这条关系我按「一般」记录。","note":"提供跨季节重复走航和仪器互校支持。","target":"team-transect","source":"notes/record.md#L24"}
+{"at":"2026-08-10T10:22:00+08:00","field":"paradigm","value":"假设驱动","state":"author-said","by":"author","quote":"我对「冰下热侵入」的取向是假设驱动。","note":"外侧暖水间歇越过浅坎进入冰架下方时，有多少热量在接触冰底之前就被湍流混合稀释？","source":"notes/record.md#L28"}
+{"at":"2026-09-20T09:43:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「冰下热侵入」已有一轮初步比较，转入探索。","note":"确认本轮工作的范围。","source":"notes/record.md#L32"}
+{"at":"2026-12-12T09:56:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议将「冰下热侵入」转入主线，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L36"}
+{"at":"2026-12-14T10:09:00+08:00","field":"stage","value":"主线","state":"author-confirmed","by":"author","quote":"「冰下热侵入」我确认把这项比较列为主线。","note":"强流过程的入流温度高，内侧热通量却并不总是更大。若暖水舌横向摆动，单列观测很容易错过最暖的核心。","source":"notes/record.md#L40"}
+{"at":"2026-12-14T10:35:00+08:00","field":"needs_author","value":true,"state":"author-said","by":"author","quote":"这件事留给我决定。","note":"请选定暖水舌入口断面的积分宽度。","source":"notes/record.md#L44"}

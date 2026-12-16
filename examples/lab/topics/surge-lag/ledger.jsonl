@@ -1,0 +1,12 @@
+{"at":"2026-06-17T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「增水错峰」记作合作课题，先看风暴增水与分汊潮位的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["tide","frost"],"state":"author-said","by":"author","quote":"这项工作归到河口潮汐、冻土演变。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:17:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「增水错峰」先把问题放在想法里。","note":"风暴路径相同时，两条河口汊道的增水峰值错开多久才足以改变汇流口的最高水位？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"柴湾宁这条关系我按「深度合作」记录。","note":"复核分汊河道的浅水模型及开闸边界。","target":"person-chai","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"聂雪阶这条关系我按「一般」记录。","note":"设计盐水入渗和冻胀的低温对照。","target":"person-nie","source":"notes/record.md#L20"}
+{"at":"2026-08-10T10:35:00+08:00","field":"paradigm","value":"假设驱动","state":"author-said","by":"author","quote":"我对「增水错峰」的取向是假设驱动。","note":"风暴路径相同时，两条河口汊道的增水峰值错开多久才足以改变汇流口的最高水位？","source":"notes/record.md#L24"}
+{"at":"2026-08-21T09:30:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「增水错峰」已有一轮初步比较，转入探索。","note":"确认本轮工作的范围。","source":"notes/record.md#L28"}
+{"at":"2026-10-14T09:43:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议将「增水错峰」转入主线，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L32"}
+{"at":"2026-10-16T09:56:00+08:00","field":"stage","value":"主线","state":"author-confirmed","by":"author","quote":"「增水错峰」我确认把这项比较列为主线。","note":"确认本轮工作的范围。","source":"notes/record.md#L36"}
+{"at":"2026-12-08T10:09:00+08:00","field":"stage","value":"成稿","state":"agent-inferred","by":"agent:scout","quote":"建议将「增水错峰」转入成稿，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L40"}
+{"at":"2026-12-10T10:22:00+08:00","field":"stage","value":"成稿","state":"author-confirmed","by":"author","quote":"「增水错峰」我确认进入成稿，保留误差来源。","note":"较浅汊道的增水峰值出现较晚，但涨潮时差距缩小。若直接相减两站的小时极值，潮位采样相位会造成虚假错峰。","source":"notes/record.md#L44"}
+{"at":"2026-12-10T10:48:00+08:00","field":"needs_author","value":true,"state":"author-said","by":"author","quote":"这件事留给我决定。","note":"请指定防护水位以主槽站还是汇流口为准。","source":"notes/record.md#L48"}

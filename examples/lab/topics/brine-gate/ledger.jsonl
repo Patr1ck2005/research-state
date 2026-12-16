@@ -1,0 +1,8 @@
+{"at":"2026-06-16T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「盐道贯通」记作合作课题，先看卤水通道与冰芯渗透的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["ice","frost"],"state":"author-said","by":"author","quote":"这项工作归到海冰过程、冻土演变。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:17:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「盐道贯通」先把问题放在想法里。","note":"海冰从底部生长时，卤水排出由平均孔隙率决定，还是受冰芯最窄的盐道限制？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"乔雾岚这条关系我按「深度合作」记录。","note":"用冷台成像核对冰内卤水的连通路径。","target":"person-qiao","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"聂雪阶这条关系我按「一般」记录。","note":"设计盐水入渗和冻胀的低温对照。","target":"person-nie","source":"notes/record.md#L20"}
+{"at":"2026-12-13T09:30:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「盐道贯通」已有一轮初步比较，转入探索。","note":"升温过程中有两根冰芯先出现贯通盐道，过了一个采样间隔才测到卤水流出。边壁融化也会形成类似的捷径。","source":"notes/record.md#L24"}
+{"at":"2026-12-13T09:43:00+08:00","field":"paradigm","value":"假设驱动","state":"agent-inferred","by":"agent:scout","quote":"根据现有设计，我建议按假设驱动组织「盐道贯通」，待作者确认。","note":"遮去距边缘两毫米内的体素，再用保守染料记录首次穿透时刻。若连通路径消失而流量不减，重新检查侧壁密封。","source":"notes/record.md#L28"}
+{"at":"2026-12-13T09:56:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L32"}

@@ -1,0 +1,12 @@
+{"at":"2026-06-13T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「温盐阶梯」记作合作课题，先看温盐阶梯与界面热通量的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["mix"],"state":"author-said","by":"author","quote":"这项工作归到海洋混合。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:17:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「温盐阶梯」先把问题放在想法里。","note":"两层相邻的温盐阶梯合并时，短暂增强的混合对整日向上热通量贡献多少？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"唐泠涧这条关系我按「深度合作」记录。","note":"复核湍流耗散率的噪声下限。","target":"person-tang","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"栗舟遥这条关系我按「一般」记录。","note":"计算深湾水团混合和氧收支。","target":"person-li","source":"notes/record.md#L20"}
+{"at":"2026-08-22T09:30:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「温盐阶梯」已有一轮初步比较，转入探索。","note":"确认本轮工作的范围。","source":"notes/record.md#L24"}
+{"at":"2026-10-15T09:43:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议将「温盐阶梯」转入主线，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L28"}
+{"at":"2026-10-17T09:56:00+08:00","field":"stage","value":"主线","state":"author-confirmed","by":"author","quote":"「温盐阶梯」我确认把这项比较列为主线。","note":"确认本轮工作的范围。","source":"notes/record.md#L32"}
+{"at":"2026-12-10T10:09:00+08:00","field":"stage","value":"成稿","state":"agent-inferred","by":"agent:scout","quote":"建议将「温盐阶梯」转入成稿，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L36"}
+{"at":"2026-12-12T10:22:00+08:00","field":"stage","value":"成稿","state":"author-confirmed","by":"author","quote":"「温盐阶梯」我确认进入成稿，保留误差来源。","note":"两个薄界面靠近时温度梯度变大，合并后的混合层却只略微增暖。整段水柱随内波升降会让固定深度记录夸大变化。","source":"notes/record.md#L40"}
+{"at":"2026-12-12T10:35:00+08:00","field":"paradigm","value":"假设驱动","state":"agent-inferred","by":"agent:scout","quote":"根据现有设计，我建议按假设驱动组织「温盐阶梯」，待作者确认。","note":"在随界面移动的坐标中重算热量收支，选取未合并阶梯作对照。若日积分没有增加，就把通量增强限定到合并时段。","source":"notes/record.md#L44"}
+{"at":"2026-12-12T10:48:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L48"}

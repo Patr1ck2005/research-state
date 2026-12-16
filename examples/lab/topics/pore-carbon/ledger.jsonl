@@ -1,0 +1,7 @@
+{"at":"2026-06-17T08:25:00+08:00","field":"type","value":"学生指导","state":"author-said","by":"author","quote":"我把「孔隙水泵」记作学生指导，先看孔隙水交换与溶解碳的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["carbon"],"state":"author-said","by":"author","quote":"这项工作归到滨海碳循环。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"指导","state":"author-said","by":"author","quote":"骆菰帆这条关系我按「指导」记录。","note":"研究生，校正孔隙水流量与浓度的时间差。","target":"person-luo","source":"notes/record.md#L12"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"柴湾宁这条关系我按「一般」记录。","note":"复核分汊河道的浅水模型及开闸边界。","target":"person-chai","source":"notes/record.md#L16"}
+{"at":"2026-11-08T09:17:00+08:00","field":"stage","value":null,"state":"unverified","by":"agent:curator","quote":"只有零散的对照笔记，尚未找到关于阶段的决定。","note":"退潮前段孔隙水出流最强，溶解碳峰值却出现在后段。以平均浓度乘总出流量会忽略二者错峰带来的偏差。","source":"notes/record.md#L20"}
+{"at":"2026-11-08T09:30:00+08:00","field":"paradigm","value":"目标驱动","state":"agent-inferred","by":"agent:scout","quote":"根据现有设计，我建议按目标驱动组织「孔隙水泵」，待作者确认。","note":"用守恒盐示踪校验水量闭合，并在沟岸背侧增设对照井。若净输出低于水量误差允许的范围，就仅给出碳通量上界。","source":"notes/record.md#L24"}
+{"at":"2026-11-08T09:43:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L28"}

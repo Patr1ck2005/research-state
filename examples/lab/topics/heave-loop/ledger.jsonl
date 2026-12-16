@@ -1,0 +1,7 @@
+{"at":"2026-06-15T08:25:00+08:00","field":"type","value":"学生指导","state":"author-said","by":"author","quote":"我把「冻胀回线」记作学生指导，先看季节冻胀与融沉回线的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["frost"],"state":"author-said","by":"author","quote":"这项工作归到冻土演变。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"指导","state":"author-said","by":"author","quote":"简沧芽这条关系我按「指导」记录。","note":"研究生，负责活动层盲测与锚点校正。","target":"person-jian","source":"notes/record.md#L12"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"安苔声这条关系我按「一般」记录。","note":"维护湖塘地温链并复查冻结界面。","target":"person-an","source":"notes/record.md#L16"}
+{"at":"2026-08-10T09:30:00+08:00","field":"paradigm","value":"目标驱动","state":"author-said","by":"author","quote":"我对「冻胀回线」的取向是目标驱动。","note":"融季结束时冻土表面没有回到上年高程，这一差额来自地下冰流失，还是测量基准也在移动？","source":"notes/record.md#L20"}
+{"at":"2026-12-07T09:17:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议把「冻胀回线」放在主线，待作者确认。","note":"浅锚记录的季节振幅偏小，两条回线在快速融化期分离。深锚附近存在积水洼地，局部冻土热状况与周围并不一致。","source":"notes/record.md#L24"}
+{"at":"2026-12-07T09:43:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L28"}

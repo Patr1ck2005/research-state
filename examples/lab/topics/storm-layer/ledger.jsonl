@@ -1,0 +1,15 @@
+{"at":"2026-06-15T08:25:00+08:00","field":"type","value":"合作课题","state":"author-said","by":"author","quote":"我把「风暴夹层」记作合作课题，先看风暴沉积与粒径双峰的关系。","note":"作者确定工作性质。","source":"notes/record.md#L4"}
+{"at":"2026-06-20T08:38:00+08:00","field":"category","value":["sand"],"state":"author-said","by":"author","quote":"这项工作归到泥沙输运。","note":"按课题涉及的过程归类。","source":"notes/record.md#L8"}
+{"at":"2026-06-27T09:30:00+08:00","field":"stage","value":"想法","state":"author-said","by":"author","quote":"「风暴夹层」先把问题放在想法里。","note":"一次风暴留下的泥沙层经过后续小浪改造，还能否从岩芯里的双粒径峰辨认两轮来沙？","source":"notes/record.md#L12"}
+{"at":"2026-07-01T08:51:00+08:00","field":"collaboration_depth","value":"深度合作","state":"author-said","by":"author","quote":"时岸白这条关系我按「深度合作」记录。","note":"比对岩芯粒径剖面与海床地形。","target":"person-shi","source":"notes/record.md#L16"}
+{"at":"2026-07-02T09:04:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"戴蒲夏这条关系我按「一般」记录。","note":"负责悬沙取样和絮团轮廓复核。","target":"person-dai","source":"notes/record.md#L20"}
+{"at":"2026-07-03T09:17:00+08:00","field":"collaboration_depth","value":"一般","state":"author-said","by":"author","quote":"绒苔取芯队这条关系我按「一般」记录。","note":"共用低温取芯流程，保留泥层与冰层界面。","target":"team-cores","source":"notes/record.md#L24"}
+{"at":"2026-07-24T09:43:00+08:00","field":"stage","value":"探索","state":"author-said","by":"author","quote":"「风暴夹层」已有一轮初步比较，转入探索。","note":"确认本轮工作的范围。","source":"notes/record.md#L28"}
+{"at":"2026-08-10T11:14:00+08:00","field":"paradigm","value":"假设驱动","state":"author-said","by":"author","quote":"我对「风暴夹层」的取向是假设驱动。","note":"一次风暴留下的泥沙层经过后续小浪改造，还能否从岩芯里的双粒径峰辨认两轮来沙？","source":"notes/record.md#L32"}
+{"at":"2026-08-18T09:56:00+08:00","field":"stage","value":"主线","state":"agent-inferred","by":"agent:scout","quote":"建议将「风暴夹层」转入主线，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L36"}
+{"at":"2026-08-20T10:09:00+08:00","field":"stage","value":"主线","state":"author-confirmed","by":"author","quote":"「风暴夹层」我确认把这项比较列为主线。","note":"确认本轮工作的范围。","source":"notes/record.md#L40"}
+{"at":"2026-09-14T10:22:00+08:00","field":"stage","value":"成稿","state":"agent-inferred","by":"agent:scout","quote":"建议将「风暴夹层」转入成稿，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L44"}
+{"at":"2026-09-16T10:35:00+08:00","field":"stage","value":"成稿","state":"author-confirmed","by":"author","quote":"「风暴夹层」我确认进入成稿，保留误差来源。","note":"确认本轮工作的范围。","source":"notes/record.md#L48"}
+{"at":"2026-10-11T10:48:00+08:00","field":"stage","value":"投稿或完成","state":"agent-inferred","by":"agent:scout","quote":"建议将「风暴夹层」转入投稿或完成，请作者核准。","note":"按本轮交付内容提出阶段建议。","source":"notes/record.md#L52"}
+{"at":"2026-10-13T11:01:00+08:00","field":"stage","value":"投稿或完成","state":"author-confirmed","by":"author","quote":"「风暴夹层」我确认本轮已经完成，后面的检验另起记录。","note":"床面只降低少许时，浅层的两个粒径峰已并为一峰，但示踪颜色仍分层。取样厚度接近细砂层厚度，可能造成额外平滑。","source":"notes/record.md#L56"}
+{"at":"2026-10-13T11:27:00+08:00","field":"needs_author","value":false,"state":"author-said","by":"author","quote":"本轮无需等我再作决定。","note":"按已列出的研究范围整理记录。","source":"notes/record.md#L60"}
