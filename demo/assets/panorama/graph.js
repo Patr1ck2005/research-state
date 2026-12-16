@@ -376,6 +376,14 @@
           if(lo>0)this.minZoom=lo;
           fits(this.minZoom);
         }
+        // Title placement depends on the zoom it is planned at, and the fit depends on the
+        // titles. While nothing else changes, the fit may only shrink, so the two settle
+        // instead of trading 1x and a slightly smaller zoom forever.
+        const key=[this.lens,this.positionVersion,w,h,this.trayOpen,this.focused].join('|'),hold=this.fitHold;
+        if(hold?.key===key&&hold.field===this.field&&hold.park===this.parkIds&&hold.z<this.minZoom){
+          this.minZoom=hold.z;fits(this.minZoom);
+        }
+        this.fitHold={key,field:this.field,park:this.parkIds,z:this.minZoom};
       }
       this.contentBounds={left,right,top,bottom};
       this.panBounds=marks||this.contentBounds;
