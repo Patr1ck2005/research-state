@@ -4,7 +4,7 @@
 
 ![科研全景：领域地形](docs/images/terrain-light.png)
 
-**[在线演示 · Live demo](https://OWNER.github.io/REPO/demo/)** — 示例课题全部虚构 · all topics and people are fictional.
+**[在线演示 · Live demo](https://patr1ck2005.github.io/research-state/demo/)** — 示例课题全部虚构 · all topics and people are fictional.
 
 ---
 
