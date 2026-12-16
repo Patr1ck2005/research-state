@@ -14,6 +14,16 @@
 
 这个仓库是一套**给 Agent 读的规范**：Agent 读懂它，就能在任意数据源（Markdown 笔记、Git 仓库、数据库）上搭建和维护研究级课题的状态，并画成一张给人看的总览。
 
+### 这也是一次发布方式的探索
+
+作者在探索 AI 时代一种新的发布方式。传统的软件发布交出一个人人通用的成品，用户去适应它。这里发布的是**想法本身**：一套成体系的规范，相当于系统化整理过的提示词。它写清要解决什么问题、核心概念是什么、数据和操作的边界在哪里、做成什么样算合格。
+
+每个人的课题、笔记和习惯都不一样。读者不必照搬这里的代码，而是把 [`spec/`](spec/) 交给自己的 Agent，在自己的数据上长出一个**高度自定义**的版本：界面可以不同，数据源可以不同，只要守住同一套认知状态和验收规则。
+
+仓库里的在线演示和示例课题库，是作者按这套规范为自己搭出的一个实例，用来说明规范落地后大概是什么样子，而不是唯一正确的实现。这种“发布规范与想法、由各自的 Agent 实现”的方式本身还在试验中，欢迎在 issue 里讨论它好用在哪里、不好用在哪里。
+
+**怎么用：** 把 `spec/` 目录和你的课题资料一起交给 Agent，先让它读[规范总览](spec/README.md)和[认知状态](spec/01-认知状态.md)，再按[验收规则](spec/05-验收规则.md)检查它做出来的东西。
+
 ### 核心概念：认知状态
 
 每一条课题状态都写明**谁说的、凭什么、是否经作者确认**。
@@ -93,6 +103,16 @@ python -m http.server 8000
 A researcher often carries dozens of topics, ideas and collaborations at once. Where does each one stand? Which ones are waiting on me? And who made each of those calls, on what evidence?
 
 This repository is a **specification written for agents**. An agent that reads it can build and maintain the state of research-grade topics on any data source (Markdown notes, Git repositories, databases) and draw it as an overview for the human.
+
+### An experiment in publishing
+
+The author is exploring a new way to publish in the age of AI. A conventional software release ships one finished product that everyone adapts to. This repository publishes **the idea itself**: a systematic specification, in effect a carefully organised set of prompts. It states the problem, the core concepts, the boundaries of data and operations, and what counts as done.
+
+Every researcher's topics, notes and habits differ. Rather than copying the code here, hand [`spec/`](spec/) to your own agent and let it grow a **highly customised** version on your own data. The interface and the data sources may differ, as long as the same epistemic states and acceptance rules hold.
+
+The live demo and the example library are one instance the author built from this spec. They show roughly what the spec looks like in practice and are not the only correct implementation. Publishing specs and ideas for each reader's agent to implement is itself still an experiment. Discussion of where it works and where it falls short is welcome in the issues.
+
+**How to use it:** give the `spec/` folder and your own research material to an agent. Have it read the [overview](spec/README.md) and [epistemic status](spec/01-认知状态.md) first, then check what it builds against the [acceptance rules](spec/05-验收规则.md).
 
 ### Core idea: epistemic status
 
